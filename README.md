@@ -11,7 +11,7 @@
 
 - ⚡ **Coding for fun**
 
-- [My Portfolio](https://mohamedkhalifa11.github.io/My-Portfolio/)
+- [My Portfolio](https://mohamedkhalifa11.netlify.app/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
