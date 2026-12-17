@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Mohamed Khalifa</h1>
-<h3 align="center">A passionate frontend developer from Egypt</h3>
+<h3 align="center">A passionate software developer from Egypt</h3>
 
 - 🔭 I graduated from the **Faculty of Computers and Information Technology, in Egypt.**
 
-- 🌱 I'm currently learning and developing **Frontend applications using (React.js and Next.js)**
+- 🌱 I'm currently learning and developing **software applications**
 
-- 💬 Ask me about **Web Technologies**
+- 💬 Ask me about **App Technologies**
 
 - 📫 How to reach me: [mohamedkhalifadev@gmail.com](mailto:mohamedkhalifadev@gmail.com)
 
 - ⚡ **Coding for fun**
 
-- [My Portfolio](https://mohamedkhalifa11.netlify.app/)
+- [My Portfolio](https://mohamedkhalifa11.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
